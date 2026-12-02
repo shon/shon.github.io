@@ -18,7 +18,7 @@ taxonomies = [
 ]
 
 [markdown.highlighting]
-highlight_code = true
+# highlight_code = true
 # Adaptive themes: switches based on system preference
 light_theme = "github-light"
 dark_theme = "github-dark"
