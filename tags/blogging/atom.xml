@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title> - blogging</title>
+    <link rel="self" type="application/atom+xml" href="https://shon.github.io/tags/blogging/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://shon.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2023-10-20T00:00:00+00:00</updated>
+    <id>https://shon.github.io/tags/blogging/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Zola</title>
+        <published>2023-10-20T00:00:00+00:00</published>
+        <updated>2023-10-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://shon.github.io/blog/zola/"/>
+        <id>https://shon.github.io/blog/zola/</id>
+        
+        <content type="html" xml:base="https://shon.github.io/blog/zola/">&lt;p&gt;This site is powered by excellent &lt;a rel=&quot;external&quot; href=&quot;https://www.getzola.org/&quot;&gt;Zola&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Some history&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;My blogging journey began with &lt;a rel=&quot;external&quot; href=&quot;https://getpelican.com/&quot;&gt;Pelican&lt;/a&gt;, which was pretty neat until I crossed paths with &lt;a rel=&quot;external&quot; href=&quot;https://github.com/vladris/tinkerer&quot;&gt;Tinkerer&lt;/a&gt;. I absolutely loved Tinkerer. I chose RestructuredText as the text markup, which was quiet popular that time among the Pythonistas during that era.&lt;/p&gt;
+&lt;p&gt;My blogging saga however took a backseat, with only sporadic ramblings on my &lt;a rel=&quot;external&quot; href=&quot;https://shon.stck.me&quot;&gt;stck&lt;/a&gt; account and for &lt;a rel=&quot;external&quot; href=&quot;https://engineering.stck.me&quot;&gt;stck engg&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Earlier this year, &lt;a rel=&quot;external&quot; href=&quot;https://ansht.me&quot;&gt;ansht.me&lt;/a&gt; inspired me to revive this site again. I flirted with the idea of writing my own SSG. On realizing that even creating own SSG could have been ideal, it would be reinventing the wheel when there are already many great tools available.
+Existing tool Tinkerer is now retired. Tinkerer&#39;s spiritual successor Baku isn&#39;t ready yet. So I considered top tools Jekyll, Hugo and Zola.&lt;/p&gt;
+&lt;p&gt;Jekyll&#39;s is great and integrated with github but I wanted something easier to setup locally. So I tried Hugo and Zola. I could get Zola running in no time and loved it&#39;s simplicity.&lt;/p&gt;
+&lt;p&gt;I wrote a script to port RestructuredText files to Markdown and restructure the source for Zola.
+Among Zola themes, &lt;a rel=&quot;external&quot; href=&quot;https://github.com/Speyll/anemone&quot;&gt;Anemone&lt;/a&gt; theme is fairly close to the minimalist style I was looking for.
+Also spent some time customizing Zola for my requirement and taste. One of the customization is using &lt;a rel=&quot;external&quot; href=&quot;https://www.jetbrains.com/lp/mono/&quot;&gt;JetBrains Mono font&lt;/a&gt; (inspiration: https://ansht.me). So all in all, the outcome is a rejuvenated blog space that felt just right, mirroring the simplicity and flexibility that I longed for.&lt;/p&gt;
+&lt;p&gt;So here’s to many more blog posts, code snippets, and the continuous quest for the perfect blogging setup!&lt;/p&gt;
+</content>
+        
+    </entry>
+</feed>
