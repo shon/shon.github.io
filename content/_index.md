@@ -7,7 +7,7 @@ title = "Shekhar Tiwatne"
 - Amateur Trekker 🏞️ 
 - Python Coder 🐍
 - Eternal Dance Student 💃
-- Traveller by heart 🎒
+- Traveler at heart 🎒
 
 ## More
 
